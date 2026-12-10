@@ -51,6 +51,5 @@ def main():
     result = chain.invoke(input={"information": information})
     print(result.content)
 
-
 if __name__ == "__main__":
     main()
